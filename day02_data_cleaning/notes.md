@@ -1,12 +1,12 @@
-### Day 2 - Data Cleaning
+# Day 2 - Data Cleaning
 
-# Objectives
+## Objectives
 - Identify missing values
 - Handle duplicates
 - Clean categorical columns
 - Prepare duration and rating columns for later analysis
 
-# Steps Perfromed
+## Steps Perfromed
 - Checked missing values across all columns
 - Filled missing text fields (director,cast,country) with unknown
 - Removed rows with missing 'date_added'
@@ -18,7 +18,7 @@
  - duration_unit(min/Season(s))
 - Saved cleaned dataset as 'netflix_titles_cleaned.csv'
 
-# Learning Points
+## Learning Points
 - Not all missing values should be dropped
 - Categorical columns should preserve meaning
 - Splitting mixed-format columns improves analysis
