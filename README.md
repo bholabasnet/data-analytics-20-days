@@ -6,6 +6,8 @@ This repository documents my 20-days hands-on learning journey in Data Analytics
 - day01_data_loading - Loading and inspecting dataset from Kaggle
 - day02_data_cleaning - Cleaning dataset for analysis and visualization
 - day03_visualization - Plotting data for visualizaion using Matplotlib 
+- day04_analysis - Analyzing data based on content_growth_over_years, rating_distribution,
+                   ranking_content_producing_countries  and content_duration
 
 ## Tools and Libraries
 
@@ -14,6 +16,8 @@ This repository documents my 20-days hands-on learning journey in Data Analytics
 - Git & Github
 - Pandas
 - Matplotlib
+- Numpy
+- Seaborn
 
 ## Goal 
 Build strong foundation in data analytics through daily practical work.
