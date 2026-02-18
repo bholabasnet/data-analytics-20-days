@@ -13,4 +13,4 @@
 - Understood importance of cleaning before grouping.
 
 ## Result
-- Generated country-wise distribution plots for Netflix dataset.
+Generated country-wise distribution plots for Netflix dataset.
