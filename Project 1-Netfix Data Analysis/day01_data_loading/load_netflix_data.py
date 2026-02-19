@@ -1,7 +1,7 @@
 import pandas as pd
 
 # Load dataset
-file_path = "day01_data_loading/data/netflix_titles.csv"
+file_path = "data/netflix_titles.csv"
 df = pd.read_csv(file_path)
 
 # Basic exploration

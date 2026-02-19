@@ -4,9 +4,6 @@ import matplotlib.pyplot as plt
 file_path = "data/netflix_titles_cleaned.csv"
 df = pd.read_csv(file_path)
 
-print("Dataset Shape:", df.shape)
-
-
 # Split multiple countries
 df["country_split"] = df["country"].str.split(",")
 
@@ -18,7 +15,6 @@ df_country["country_split"] = df_country["country_split"].str.strip()
 
 # Analysis 1: Top 10 Content Producing Countries
 top_countries = df_country["country_split"].value_counts().head(10)
-print(top_countries)
 
 top_countries.plot(kind="bar")
 plt.title("Top 10 Netflix Content Producing Countries")
@@ -39,7 +35,6 @@ country_type = (
         .sort_values(by="Movie", ascending=False)
         .head(10)
 )
-print(country_type)
 
 country_type.plot(kind="bar")
 plt.title("Top 10 Netflix Content Producing Countries by Type")
