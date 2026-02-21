@@ -1,26 +1,33 @@
-# Day 7 - Student Performance Dataset(Initial Analysis) 
+# Project 2 - Student Performance Analysis
 
-## Objectives
-- To start Project 2 using Student Performance Dataset
-- To understand dataset structure
-- To perform initial exploratory analysis
-- To identify key performance patterns
+## Project Summary
 
-## Observations
-- Dataset shape: (1000,8)
-- No missing values in any column.
+### Dataset Inspection
+- Shape: (1000,8)
+- No missing values found
+- Data types properly structures
+
+### Observations
+#### Gender Distribution
 - Female students are slightly more than male students.
-- Average math score is nearly 66.
-- Students who completed test preparation course scored higher.
+- Males perform better in math.
+- Females perform better in reading and writing.
+
+#### Lunch Type
 - Students with standard lunch performed better than free/reduced lunch.
+- Free/reduced lunch students have lower average scores.
+
+#### Test Preparation
+- Students who completed test preparation course scored higher.
+- Clear academic benefit from structured preparation.
+
+#### Correlation
+- Reading and writing scores are strongly correlated.
+- Math is moderately correlated with both reading and writing.
 
 ## Learning Points
 - Not all datasets require heavy cleaning - some are already structured.
 - 'groupby()' is powerful for comparing categories.
 - Business insight comes from comparison, not just averages.
 - Writing observations improve analytical thinking.
-
-## Result
-- Initial dataset understanding completed.
-- Key performance differences identified.
-- Ready for structured visualization and insight documentation in next session.
+- Applied correlation heatmap for relationship analysis.

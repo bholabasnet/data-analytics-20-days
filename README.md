@@ -1,36 +1,43 @@
 # Data Analytics - 20 Days Learning and Application
 This repository documents my structured 20-days hands-on learning journey in Data Analytics, where I apply Python programming and real-world datasets to build practical analytical skills.
-The focus is on data cleaning, exploratory data analysis(EDA), visualization and extracting meaningful insights rather than just writing code.
+The goal of this journey is not just writing Python code, but building strong analytical skills in a structured manner.
+
+- Data cleaning and preprocessing
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- Insight extraction
+- Structured project documentation
+- Version control using Git and tracking with GitHub
+
+Each project applies real-world datasets to simulate practical data analysis scenarios.
 
 # Project Structure
 ## Project 1 - Netflix Data Analysis (Completed)
 This project focuses on perfroming end-to-end analysis on the Netflix Movies & TV Shows dataset from Kaggle.
 
-## Day-wise Workflow
-- **day01_data_loading**
-    Loading and inspecting dataset using head(), info(), describe() and checking missing values.
-- **day02_data_cleaning**
-    Handling missing values, removing duplicated, converting date columns, standardizing categorical data.
-- **day03_visualization**
-    Creating foundational visualizations using Matplotlib to understand content distribution.
-- **day04_analysis**
-    Analyzing:
-    - Content growth over years
-    - Rating distribution
-    - Duration analysis
-    - Release year trends
-- **day05_genre_content_composition_analysis**
-    Exploring genre dominance and content_type contribution.
-- **day06_country_analysis**
-    Identifying top 10 content-producing countries and analyzing Movies vs TV Shows distribution across countries.
+Focus Areas:
+- Data cleaning and preprocessing
+- Content growth analysis
+- Genre analysis
+- Country-wise distribution
+- Duration analysis
+- Rating trends
+-> Detailed documentation available inside the project folder.
 
-# Key Insights from Netflix Analysis
-- Movies dominates Netflix content compared to TV Shows.
-- Content production increased significantly after 2015.
-- The United States and India are among the top content-producing        countries.
-- Most movies fall within the 80-120 minute duration range.
-- Genre distribution shows strong dominance of Drama and International content.
-- Content type distribution varies across countries.
+
+## Project 2 - Student Performance Analysis (Completed)
+This project focuses on conducting exploratory data analysis to understand the impact of gender, socioeconomic indicators and preparation on academic performance.
+
+Focus Areas:
+- Gender-based performance comparison
+- Impact of lunch type
+- Effect of test preparation
+- Score distribution analysis
+- Correlation between subjects
+-> Detailed documentation available inside the project folder.
+
+## Project 3 - (Planned)
+A larger business-oriented data project to apply accumulated skills in a more structured format.
 
 # Tools & Technologies Used
 - Python
@@ -44,19 +51,22 @@ This project focuses on perfroming end-to-end analysis on the Netflix Movies & T
 # Skills Developed
 - Data cleaning and preprocessing techniques
 - Handling missing and inconsistent data
+- Exploratory Data Analysis (EDA)
 - Working with date-time conversions
 - Data aggregation using 'groupby()'
 - Exploding multi-value categorical columns
 - Data visualization for insight generation
 - Structured Git-based project tracking
+- Structured project documentation
 
 # 20-Day Goal
 - Build strong foundation in data analytics
 - Complete 2 mini projects
 - Complete 1 main business-oriented project
 - Strengthen analytical thinking
-- Prepare a structured GitHub repository
+- Prepare a professional GitHub portfolio
 
 # Current Status
 ✅ Project 1 Completed - (Netflix Data Analysis) 
-⏳ Preparing for Project 2
+✅ Project 2 Completed - (Students Performance Analysis) 
+⏳ Preparing for Project 3
