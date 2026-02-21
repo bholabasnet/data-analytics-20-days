@@ -39,7 +39,7 @@ Netflix Titles Dataset
 ## Key Insights & Findings
 - Movies dominates Netflix content compared to TV Shows.
 - Content production increased significantly after 2015.
-- The United States and India are among the top content-producing        countries.
+- The United States and India are among the top content-producing countries.
 - Most movies fall within the 80-120 minute duration range.
 - Genre distribution shows strong dominance of Drama and International content.
 - Content type distribution varies across countries.
