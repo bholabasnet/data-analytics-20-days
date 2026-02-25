@@ -25,19 +25,6 @@ Type: Multi-table relational dataset
 - geolocation
 - category translation
 
-## Project Structure
-
-Project 3-Olist_Ecommerce/
-│
-├── data/
-│   ├── raw/
-│   └── processed/
-│
-├── scripts/
-│
-├── README.md
-└── notes.md
-
 ## Data Modeling Strategy
 🔹Step 1 – Revenue Foundation
 - Aggregated order_items to calculate revenue per order
@@ -51,10 +38,9 @@ Project 3-Olist_Ecommerce/
 🔹Step 3 - 
 
 ## Key KPIs
-Total Revenue -	13,591,643.7
-Total Orders -	99,441
-Average Order Value	- 136.68
-
+- Total Revenue: 13,591,643.7 
+- Total Orders: 99,441
+- Average Order Value: 136.68
 
 ## Analysis Phases
 🔹 Phase 1 – Revenue & Sales Trend Analysis
@@ -83,10 +69,6 @@ Average Order Value	- 136.68
 - Built revenue aggregation
 - Created orders_revenue table
 - Calculated Total Revenue & AOV
-
-### Day 10 – Monthly Trend
-- Created monthly_trend table
-- Calculated revenue growth %
 
 ## Technical Learnings
 - Multi-table joins
