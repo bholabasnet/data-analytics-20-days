@@ -1,5 +1,6 @@
 import pandas as pd
 import os
+import matplotlib.pyplot as plt
 
 # 1. Loading the Processed Data
 
@@ -40,3 +41,23 @@ monthly_trend.to_csv(
     index=False
 )
 print("Monthly trend saved")
+
+# 5. Visualizing the Monthly Revenue Trend
+
+plt.figure(figsize=(10,6))
+plt.plot(monthly_trend['year_month'].astype(str),monthly_trend['total_revenue'])
+plt.xticks(rotation=45)
+plt.title("Monthly Revenue Trend")
+plt.tight_layout()
+plt.savefig("../images/monthly_trend.png")
+plt.show()
+
+# 6. Visualizing the Orders Trend
+
+plt.figure(figsize=(10,6))
+plt.plot(monthly_trend['year_month'].astype(str),monthly_trend['total_orders'])
+plt.xticks(rotation=45)
+plt.title("Monthly Orders Trend")
+plt.tight_layout()
+plt.savefig("../images/orders_trend.png")
+plt.show()

@@ -12,7 +12,7 @@ Perform end-to-end business analytics on a real-world multi-table e-commerce dat
 - Which sellers and products drive revenue?
 
 ## Dataset Overview
-Source: Olist Brazilian E-Commerce Dataset
+Source:Brazilian E-Commerce Public Dataset by Olist (Kaggle)
 Type: Multi-table relational dataset
 
 **Core Tables Used**
@@ -35,10 +35,14 @@ Type: Multi-table relational dataset
 - Created monthly revenue trend table
 - Calculated revenue growth %
 
-🔹Step 3 - 
+🔹Step 3 - Geographical Aggregation
+- Calculated revenue by state
+- Calculated orders by state
+- Calculated AOV by state
+- saved processed table for further analysis, if needed..
 
 ## Key KPIs
-- Total Revenue: 13,591,643.7 
+- Total Revenue: 13,591,643.70
 - Total Orders: 99,441
 - Average Order Value: 136.68
 
@@ -65,10 +69,59 @@ Type: Multi-table relational dataset
 - Revenue concentration analysis
 
 ## Daily Progress Log
-### Day 09 – Revenue Foundation
-- Built revenue aggregation
-- Created orders_revenue table
-- Calculated Total Revenue & AOV
+### Day 09 – Revenue Data Modeling Foundation
+#### Work Completed
+- Aggregated 'order_items' to calculate revenue per order
+- Created 'orders_revenue.csv'
+- Merged revenue data with orders table
+- Calculated:
+  - Total Revenue
+  - Total Orders
+  - Average Order Value (AOV)
+
+#### Key Insights
+Established the revenue foundation required for all future business analysis.
+
+
+### Day 10 – Revenue Trend & Geographical Analysis
+#### Time-Based Analysis
+- Created monthly revenue trend table
+- Calculated monthly order volume
+- Computed Month-over-Month revenue growth
+- Identified seasonality patterns
+
+#### Geographical Analysis
+- Calculated revenue by state
+- Calculated total orders by state
+- Computed Average Order Value (AOV) by state
+- Saved processed datasets:
+  - 'monthly_trend.csv'
+  - 'revenue_by_state.csv'
+  - 'orders_by_state.csv'
+  - 'aov_by_state.csv'
+
+#### Key Insights
+- Revenue shows steady growth from 2016-12 to 2017-03.
+- Highest revenue month: 2017-11.
+- Revenue drops sharply after 2018-08 (likely incomplete data).
+- Order growth is proportional to revenue growth.
+- SP (São Paulo) is the top revenue-generating state (~5M).
+- Revenue concentration exists but is not extreme.
+- Revenue dominance in SP is primarily volume-driven.
+
+## Key Observations
+- Revenue shows steady growth from '2016-12' to '2017-03'.
+- Highest revenue month: '2017-11'.
+- Revenue drops sharply after '2018-08', dataset appears incomplete for the final month.
+- Order growth is proportional to revenue growth.
+- November 2017 shows a revenue spike, possibly influenced by seasonal promotions.
+
+## Data Assets Generated
+- orders_revenue.csv
+- monthly_trend.csv
+- revenue_by_state.csv
+- orders_by_state.csv
+- aov_by_state.csv
 
 ## Technical Learnings
 - Multi-table joins
@@ -76,6 +129,6 @@ Type: Multi-table relational dataset
 - Time-series grouping
 - KPI calculation
 - Business-focused analysis mindset
-
+- Revenue modeling from transactional data
 
 
