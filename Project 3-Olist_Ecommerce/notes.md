@@ -47,6 +47,17 @@ Type: Multi-table relational dataset
 - Calculated AOV by category
 - Saved processed dataset 
 
+🔹Step 5- Customer Behaviour and RFM Aggregation
+- Calculated:
+ - Total Order per Customer
+ - Total Revenue per Customer
+ - First Order Date
+ - Last Order Date
+ - Average Orders per Customer 
+ - Repeat Customer Rate
+- Calculated RFM value
+- Created RFM Table
+
 ## Key KPIs
 - Total Revenue: 13,591,643.70
 - Total Orders: 99,441
