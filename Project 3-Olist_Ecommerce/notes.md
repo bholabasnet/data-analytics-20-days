@@ -41,6 +41,12 @@ Type: Multi-table relational dataset
 - Calculated AOV by state
 - saved processed table for further analysis, if needed..
 
+🔹Step 4- Category Aggregation
+- Calculated revenue by category
+- Calculated orders by category
+- Calculated AOV by category
+- Saved processed dataset 
+
 ## Key KPIs
 - Total Revenue: 13,591,643.70
 - Total Orders: 99,441
@@ -64,9 +70,11 @@ Type: Multi-table relational dataset
 - Shipping performance by state
 
 🔹 Phase 4 – Seller & Product Insights
-- Top sellers by revenue
-- Product category performance
-- Revenue concentration analysis
+- Revenue by product category
+- Top 10 revenue-generating categories
+- Average Order Value (AOV) by category
+- Revenue concentration analysis (Top 10 share)
+
 
 ## Daily Progress Log
 ### Day 09 – Revenue Data Modeling Foundation
@@ -94,11 +102,12 @@ Established the revenue foundation required for all future business analysis.
 - Calculated revenue by state
 - Calculated total orders by state
 - Computed Average Order Value (AOV) by state
-- Saved processed datasets:
-  - 'monthly_trend.csv'
-  - 'revenue_by_state.csv'
-  - 'orders_by_state.csv'
-  - 'aov_by_state.csv'
+
+#### Product Category Analysis
+- Calculated revenue by product category
+- Identified Top 10 revenue-generating categories
+- Calculated Average Order Value (AOV) by category
+- Measured revenue concentration (Top 10 share ~63%)
 
 #### Key Insights
 - Revenue shows steady growth from 2016-12 to 2017-03.
@@ -108,20 +117,74 @@ Established the revenue foundation required for all future business analysis.
 - SP (São Paulo) is the top revenue-generating state (~5M).
 - Revenue concentration exists but is not extreme.
 - Revenue dominance in SP is primarily volume-driven.
+- Top 3 revenue categories:
+ - beleza_saude
+ - relogios_presentes
+ - cama_mesa_banho
+- Revenue is moderately concentrated, with Top 10 categories contributing ~63% of total revenue.
+- PCS category has the highest AOV.
+- High-revenue categories are volume driven.
+- High-AOV categories are price-driven (premium segment behaviour).
 
-## Key Observations
-- Revenue shows steady growth from '2016-12' to '2017-03'.
-- Highest revenue month: '2017-11'.
-- Revenue drops sharply after '2018-08', dataset appears incomplete for the final month.
-- Order growth is proportional to revenue growth.
-- November 2017 shows a revenue spike, possibly influenced by seasonal promotions.
+### Day 11 - Customer Behaviour & RFM
+#### Customer Data Modeling
+- created `customer_summary.csv`
+- Aggregated;
+ - Total Orders per Customer
+ - Total Revenue per Customer
+ - First Order Date
+ - Last Order Date
+- Calculated:
+ - Average Orders per Customer -> 1.03
+ - Repeat Customer Rate -> 3%
+
+#### RFM Analysis Implementation
+- Built RFM table using:
+ - Recency-> Days since last purchase
+ - Frequency-> Total orders per customer
+ - Monetary-> Total revenue per customer
+- Generated:
+ - `rfm-table.csv`
+ - RFM Scores(1-5 scale)
+ - Segment Classification
+
+ #### Customer Segmentation Results
+ - Lost : 55006
+ - At Risk : 19540
+ - New Customer : 17971
+ - Loyal : 805
+ - Champion : 36
+
+#### Key Business Insights
+- Majority of customers are Lost (~59%) → High churn environment.
+- Repeat purchase rate is very low (3%) → Marketplace is acquisition-heavy.
+- Very small Loyal & Champion base → Strong retention opportunity.
+- Business growth depends heavily on continuous new customer acquisition.
+
+#### Strategic Interpretation
+The platform:
+- Has strong acquisition
+- Has weak retention
+- Shows high churn behavior
+- Has limited revenue concentration among elite customers
+
+This creates future opportunities for:
+- Retention strategy modeling
+- Customer lifetime value analysis
+- Churn prediction modeling
 
 ## Data Assets Generated
 - orders_revenue.csv
 - monthly_trend.csv
-- revenue_by_state.csv
+- state_revenue.csv
 - orders_by_state.csv
 - aov_by_state.csv
+- revenue_by_category.csv
+- orders_by_category.csv
+- aov_by_category.csv
+- orders_revenue_dataset.csv
+- customer_summary.csv
+- rfm-table.csv
 
 ## Technical Learnings
 - Multi-table joins
