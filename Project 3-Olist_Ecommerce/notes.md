@@ -58,6 +58,15 @@ Type: Multi-table relational dataset
 - Calculated RFM value
 - Created RFM Table
 
+🔹Step 6- Delivery and Logistics Performance Analysis
+- Calculated:
+ - Delivery Days
+ - Delay Days
+ - Average Delivery Days
+ - Late Delivery percentage
+- Created delivery performance metrics
+- Created delivery performance segement by state
+
 ## Key KPIs
 - Total Revenue: 13,591,643.70
 - Total Orders: 99,441
@@ -178,11 +187,40 @@ The platform:
 - Has weak retention
 - Shows high churn behavior
 - Has limited revenue concentration among elite customers
-
 This creates future opportunities for:
 - Retention strategy modeling
 - Customer lifetime value analysis
 - Churn prediction modeling
+
+### Day 12 - Delivery and Logistics Performance Analysis
+#### Delivery Data Modeling
+- Filtered delivered orders
+- Calculated:
+ - Delivery Days(Actual delivery time)
+ - Delay Days(Actual vs Estimated difference)
+- Created delivery performance metrics
+
+#### Delivery KPIs
+- Average Delivery Days analyzed
+- Late Delivery Percentage calculated
+- Delivery performance segmented by state
+
+#### Delivery vs Customer Satisfaction
+- Merged delivery metrics with review dataset
+- Aggregated:
+ - Average delivery days by review score
+ - Late delivery percentage by review score
+- Calculated Pearson Correlation between:
+ - Review Score
+ - Late Delivery
+#### Correlation Result
+- -0.9373 (Strong Negative Correlation)
+
+#### Key Business Insights
+- Late delivery significantly reduces review scores.
+- States like AL show higher delivery delay rates.
+- Logistics performance is directly linked to customer satisfaction.
+- Improving delivery efficiency can improve retention and brand perception.
 
 ## Data Assets Generated
 - orders_revenue.csv
@@ -196,6 +234,9 @@ This creates future opportunities for:
 - orders_revenue_dataset.csv
 - customer_summary.csv
 - rfm-table.csv
+- delivery_by_state.csv
+- delivery_summary.csv
+- delivery_vs_review.csv
 
 ## Technical Learnings
 - Multi-table joins
