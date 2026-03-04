@@ -67,6 +67,13 @@ Type: Multi-table relational dataset
 - Created delivery performance metrics
 - Created delivery performance segement by state
 
+🔹Step 7- Seller Marketplace Analysis
+- Calculated:
+ - Seller Revenue Concentration
+ - Average Revenue per Seller
+ - Revenue Trend Over Time
+ - Active Seller Count
+ 
 ## Key KPIs
 - Total Revenue: 13,591,643.70
 - Total Orders: 99,441
@@ -109,6 +116,7 @@ Type: Multi-table relational dataset
 
 #### Key Insights
 Established the revenue foundation required for all future business analysis.
+
 
 
 ### Day 10 – Revenue Trend & Geographical Analysis
@@ -222,6 +230,42 @@ This creates future opportunities for:
 - Logistics performance is directly linked to customer satisfaction.
 - Improving delivery efficiency can improve retention and brand perception.
 
+### Day 13 Seller Marketplace Analysis
+#### Seller Revenue Concentration
+- Total Sellers: 2970
+- Total 18% sellers generate 80% of total revenue
+- Top 5% sellers generate ~53% of revenue
+
+#### Seller Performance by State
+ Top State:SP
+- Revenue Share: 64%
+- Sellers: 1769
+- Average Revenue per Seller: ~4810
+
+#### Seller Performance by Category
+Top Categories:
+- health_beauty(Highly competitive)
+- watches_gifts(High seller power,high avg revenue)
+- bed_bath_table(Balanced structure)
+
+#### Seller Revenue Trend Over Time
+- Revenue trend upward overall
+- Active seller count also increasing
+- December 2016 shows temporary dip
+- Growth resumes steadily afterward
+
+#### Key Insights
+-  Marketplace follows a strong Pareto distribution. Revenue is highly concentrated among top-tier sellers.
+- SP dominance is volume-driven(seller-density), not extreme seller efficiency.
+- Categories show different competitive dynamics-- fragmented,balanced and concentrated markets.
+- Marketplace is in expansion phase with growing seller participation and revenue scaling.
+
+#### Conclusion
+- Revenue concentration risk
+- Geographic dependency
+- Category-level structural differences
+- Healthy ecosystem growth trend
+
 ## Data Assets Generated
 - orders_revenue.csv
 - monthly_trend.csv
@@ -237,6 +281,10 @@ This creates future opportunities for:
 - delivery_by_state.csv
 - delivery_summary.csv
 - delivery_vs_review.csv
+- seller_category_summary.csv
+- seller_pareto_analysis.csv
+- seller_state_summary.csv
+- seller_summary.csv
 
 ## Technical Learnings
 - Multi-table joins
